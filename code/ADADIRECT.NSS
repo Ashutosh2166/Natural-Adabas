@@ -28,7 +28,7 @@ END-FIND
 
 * Adabas direct call example (L3 open)
 CALL 'ADABAS' 'L3' 'BK' 0 0 #ISN-BUFFER #RC #SUBRC
-IF #RC <> 0
+IF #RC != 0
   WRITE 'ADABAS L3 CALL FAILED RC:' #RC
 END-IF
 END
