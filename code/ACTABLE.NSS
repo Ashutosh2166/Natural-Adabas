@@ -42,7 +42,7 @@ MOVE 14140 TO #ACT-RANGE-KM(5)
 
 WRITE 'CODE   NAME                  F  J   Y    CARGO(kg)  RANGE(km)'
 WRITE '------------------------------------------------------------'
-FOR #I = 1 TO 5
+FOR #I = 1 TO 10
   WRITE #ACT-CODE(#I) #ACT-NAME(#I) #ACT-FIRST(#I)
         #ACT-BUSINESS(#I) #ACT-ECON(#I)
         #ACT-CARGO-KG(#I) #ACT-RANGE-KM(#I)
